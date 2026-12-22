@@ -321,12 +321,9 @@ export const projects: Project[] = [
   {
     title: "Hu Tao & Boo Tao",
     slug: "hu-tao-boo-tao",
+    externalLink: "https://github.com/shikoft/hu-tao-blenderr",
     image: "/showcase/hu-tao.webp",
     desc: "A 12-second Genshin Impact fan animation.",
-    overview: "Hu Tao and Boo Tao swap roles in a short scare-and-counter-scare scene. The Blender work focuses on readable poses, reaction timing, and stylized lighting.",
-    designDirection: "A round gateway frames the setup; closer shots make Hu Tao’s reaction easier to read.",
-    galleryIntro: "A frame from the Blender animation. Genshin Impact characters belong to their respective rights holders.",
-    meta: {"year":2026,"tech":["Blender"]},
   },
   {
     title: "Sandrone đánh piano",

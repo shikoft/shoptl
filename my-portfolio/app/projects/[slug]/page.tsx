@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import ProjectGallery from "@/components/ProjectGallery";
 import { projects } from "@/data/projects";
 
@@ -13,6 +13,7 @@ export default function ProjectDetailPage({ params }: Props) {
   const project = projects.find((item) => item.slug === params.slug);
 
   if (!project) return notFound();
+  if (project.externalLink) redirect(project.externalLink);
 
   const publishedDate = project.publishedAt
     ? new Intl.DateTimeFormat("vi-VN", {
