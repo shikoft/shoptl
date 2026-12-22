@@ -33,30 +33,30 @@ export default function ContactSection() {
   return (
     <motion.section
       id="contact"
-      className="mx-auto max-w-6xl bg-white px-6 py-16 text-slate-900"
+      className="max-w-6xl mx-auto px-6 py-20 bg-white text-black overflow-hidden"
       initial={{ opacity: 0, y: 16 }}
       whileInView={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.5 }}
       viewport={{ once: true }}
     >
-      <h2 className="mb-10 text-center text-4xl font-bold text-cyan-700">CONTACT ME</h2>
-      <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]">
-        <div className="space-y-3">
-          <a href={`mailto:${contactEmail}`} className="flex items-center gap-3 rounded-xl border border-cyan-100 p-4 hover:bg-cyan-50">
-            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" className="h-6 w-6 shrink-0 text-cyan-700">
+      <h2 className="text-4xl font-bold text-center text-cyan-500 mb-14">CONTACT ME</h2>
+      <div className="grid grid-cols-1 gap-8 md:grid-cols-3 lg:gap-12">
+        <div className="flex flex-col gap-6">
+          <a href={`mailto:${contactEmail}`} className="w-full rounded-xl border border-cyan-400/40 px-6 py-5 text-center transition hover:border-cyan-500">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" className="mx-auto mb-2 h-8 w-8 text-cyan-600">
               <rect x="3" y="5" width="18" height="14" rx="2" /><path d="m4 7 8 6 8-6" />
             </svg>
-            <span className="min-w-0 break-all text-sm">{contactEmail}</span>
+            <span className="break-words text-sm text-gray-600">{contactEmail}</span>
           </a>
-          <a href="https://github.com/shikoft" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 rounded-xl border border-cyan-100 p-4 hover:bg-cyan-50">
-            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" className="h-6 w-6 shrink-0 text-cyan-700">
+          <a href="https://github.com/shikoft" target="_blank" rel="noopener noreferrer" className="w-full rounded-xl border border-cyan-400/40 px-6 py-5 text-center transition hover:border-cyan-500">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" className="mx-auto mb-2 h-8 w-8 text-cyan-600">
               <path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18" />
             </svg>
-            <span className="text-sm">GitHub / shikoft</span>
+            <span className="text-sm text-gray-600">GitHub / shikoft</span>
           </a>
         </div>
 
-        <div className="space-y-4 rounded-2xl border border-cyan-100 bg-cyan-50/50 p-5 sm:p-6">
+        <div className="w-full space-y-4 rounded-2xl bg-gray-100 p-6 md:col-span-2">
           <div>
             <h3 className="text-xl font-bold">Compose an email</h3>
             <p className="mt-1 text-sm text-slate-600">Write here, then open your email app to review and send.</p>
@@ -84,7 +84,7 @@ export default function ContactSection() {
               </svg>
               Open email app
             </a>
-            <button type="button" onClick={copyDraft} disabled={!message.trim()} className="rounded-lg border border-cyan-200 px-4 py-2.5 text-sm font-semibold text-cyan-800 hover:bg-white disabled:opacity-50">
+            <button type="button" onClick={copyDraft} disabled={!message.trim()} className="rounded-lg border border-gray-300 bg-white px-4 py-2.5 text-sm font-semibold text-black hover:border-cyan-400 disabled:opacity-50">
               Copy draft
             </button>
           </div>
