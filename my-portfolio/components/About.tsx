@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 const socials = [
   {
     name: "Facebook",
-    url: "https://www.facebook.com/Thu.79.non"
+    url: "https://www.facebook.com/tanloc.shikoft"
   },
   {
     name: "YouTube",
@@ -13,13 +13,14 @@ const socials = [
   {
     name: "TikTok",
     url: "https://www.tiktok.com/@shikoliveuwu"
-  }
+  },
+  { name: "GitHub", url: "https://github.com/shikoft" }
 ];
 
 export default function About() {
   return (
     <section className="py-28 bg-white text-black">
-      <div className="mx-auto grid max-w-7xl items-center gap-10 px-6 md:grid-cols-2 lg:gap-16">
+      <div className="mx-auto grid max-w-6xl items-center gap-10 px-6 md:grid-cols-[minmax(0,1fr)_20rem] lg:gap-16">
         
         {/* TEXT */}
         <motion.div
@@ -27,15 +28,16 @@ export default function About() {
           whileInView={{ x: 0, opacity: 1 }}
           transition={{ duration: 0.6 }}
         >
-          <h2 className="text-5xl font-extrabold text-primary mb-6">
+          <h2 className="mb-4 text-sm font-bold tracking-[0.24em] text-cyan-700">
             ABOUT
           </h2>
 
-          <h3 className="mb-4 flex flex-wrap items-baseline gap-x-3 gap-y-2 text-3xl font-extrabold tracking-tight sm:text-4xl">
-            <span>Luu Tan Loc</span>
-            <span className="text-xl font-semibold text-slate-500 sm:text-2xl">/ ShikoFT</span>
-            <span className="rounded-full bg-cyan-100 px-3 py-1 text-base font-bold tracking-normal text-cyan-900 sm:text-lg">/Habyss</span>
+          <h3 className="text-3xl font-extrabold tracking-tight sm:text-4xl">
+            Luu Tan Loc
           </h3>
+          <p className="mb-4 mt-2 text-base font-semibold text-slate-600">
+            /ShikoFT <span className="ml-2 text-cyan-700">/Habyss</span>
+          </p>
 
           <p className="text-gray-600 leading-relaxed mb-6">
             Video Creator / Motion Graphics Designer <br />
@@ -50,7 +52,7 @@ export default function About() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="
-                  px-5 py-2 rounded-full
+                  inline-flex min-h-10 min-w-24 items-center justify-center rounded-full px-4 py-2
                   border border-primary
                   text-primary
                   hover:bg-primary hover:text-black

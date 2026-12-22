@@ -34,7 +34,7 @@ export default function WorkCard({
       <img
         src={image}
         alt={title}
-        className="w-full h-[220px] md:h-[260px] lg:h-[288px] 2xl:h-[300px] object-cover"
+        className="block aspect-video w-full object-cover"
       />
 
       {/* DESKTOP */}

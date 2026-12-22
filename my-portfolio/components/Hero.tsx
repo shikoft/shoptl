@@ -23,8 +23,7 @@ export default function Hero() {
         </h1>
 
         <p className="text-xl md:text-2xl animate-fade-in fade-delay-2">
-          My Name Is Luu Tan Loc{" "}
-          <span className="text-cyan-400 font-semibold">SHIKOFT <span className="text-cyan-200">/Habyss</span></span>
+          Luu Tan Loc
         </p>
       </div>
     </section>
