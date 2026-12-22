@@ -31,26 +31,15 @@ export default function WorksSection() {
       </motion.h2>
 
       <motion.div
-        className="
-          max-w-6xl mx-auto px-6
-          grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3
-          gap-10
-        "
+        className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8 min-[1440px]:grid-cols-4"
         variants={listVariants}
         initial="hidden"
         whileInView="show"
         viewport={{ once: true, amount: 0.2 }}
       >
         {projects.map((project, i) => {
-          const href = project.externalLink
-            ? project.externalLink
-            : project.directLink
-              ? project.directLink
-              : project.slug
-              ? `/projects/${project.slug}`
-              : undefined;
-          const external = Boolean(project.externalLink);
-          const direct = Boolean(project.directLink);
+          const href = project.externalLink || project.directLink ||
+            (project.slug ? `/projects/${project.slug}` : undefined);
 
           return (
             <motion.div
@@ -62,8 +51,8 @@ export default function WorksSection() {
                 image={project.image}
                 desc={project.desc}
                 href={href}
-                external={external}
-                direct={direct}
+                external={Boolean(project.externalLink)}
+                direct={Boolean(project.directLink)}
               />
             </motion.div>
           );
