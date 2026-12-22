@@ -22,9 +22,9 @@ export default function Hero() {
           Hi! Welcome To My Profile
         </h1>
 
-        <p className="text-lg md:text-xl animate-fade-in fade-delay-2">
+        <p className="text-xl md:text-2xl animate-fade-in fade-delay-2">
           My Name Is Luu Tan Loc{" "}
-          <span className="text-cyan-400 font-semibold">SHIKOFT</span>
+          <span className="text-cyan-400 font-semibold">SHIKOFT <span className="text-cyan-200">/Habyss</span></span>
         </p>
       </div>
     </section>

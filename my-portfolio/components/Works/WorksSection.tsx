@@ -35,7 +35,7 @@ export default function WorksSection() {
         variants={listVariants}
         initial="hidden"
         whileInView="show"
-        viewport={{ once: true, amount: 0.2 }}
+        viewport={{ once: true }}
       >
         {projects.map((project, i) => {
           const href = project.externalLink || project.directLink ||

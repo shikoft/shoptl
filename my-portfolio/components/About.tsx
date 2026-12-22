@@ -19,7 +19,7 @@ const socials = [
 export default function About() {
   return (
     <section className="py-28 bg-white text-black">
-      <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center px-6">
+      <div className="mx-auto grid max-w-7xl items-center gap-10 px-6 md:grid-cols-2 lg:gap-16">
         
         {/* TEXT */}
         <motion.div
@@ -31,8 +31,10 @@ export default function About() {
             ABOUT
           </h2>
 
-          <h3 className="text-2xl font-bold mb-3">
-            Luu Tan Loc / ShikoFT
+          <h3 className="mb-4 flex flex-wrap items-baseline gap-x-3 gap-y-2 text-3xl font-extrabold tracking-tight sm:text-4xl">
+            <span>Luu Tan Loc</span>
+            <span className="text-xl font-semibold text-slate-500 sm:text-2xl">/ ShikoFT</span>
+            <span className="rounded-full bg-cyan-100 px-3 py-1 text-base font-bold tracking-normal text-cyan-900 sm:text-lg">/Habyss</span>
           </h3>
 
           <p className="text-gray-600 leading-relaxed mb-6">
@@ -40,7 +42,7 @@ export default function About() {
             Focus on clean visual, smooth animation and storytelling.
           </p>
 
-          <div className="flex gap-4">
+          <div className="flex flex-wrap gap-3">
             {socials.map((item) => (
               <a
                 key={item.name}
@@ -72,7 +74,7 @@ export default function About() {
             whileHover={{ scale: 1.08 }}
             transition={{ type: "spring", stiffness: 200, damping: 15 }}
             className="
-              w-64 h-64 rounded-full
+              aspect-square w-72 max-w-full rounded-full md:w-80
               p-1
               bg-primary
               cursor-pointer
@@ -80,7 +82,7 @@ export default function About() {
           >
             <img
               src="/avatar.png"
-              alt="Avatar"
+              alt="Luu Tan Loc profile avatar"
               className="
                 w-full h-full rounded-full
                 object-cover
