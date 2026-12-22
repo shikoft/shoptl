@@ -33,7 +33,7 @@ export default function About() {
           </h2>
 
           <h3 className="text-2xl font-bold mb-3">
-            Luu Tan Loc / ShikoFT /Habyss
+            Luu Tan Loc <span className="font-normal">/ ShikoFT /Habyss</span>
           </h3>
 
           <p className="text-gray-600 leading-relaxed mb-6">
