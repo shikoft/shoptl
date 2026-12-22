@@ -92,7 +92,7 @@ export default function SectionTabs() {
       </div>
 
       {/* TAB CONTENT */}
-      <div className={`mx-auto px-6 ${active === "projects" ? "max-w-screen-2xl" : "max-w-6xl"}`}>
+      <div className={`mx-auto px-6 ${active === "projects" ? "min-[1440px]:px-12" : "max-w-6xl"}`}>
         <AnimatePresence mode="wait">
           {active === "projects" && (
             <motion.div
