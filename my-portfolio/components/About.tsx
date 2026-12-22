@@ -20,7 +20,7 @@ const socials = [
 export default function About() {
   return (
     <section className="py-28 bg-white text-black">
-      <div className="mx-auto grid max-w-6xl items-center gap-10 px-6 md:grid-cols-[minmax(0,1fr)_20rem] lg:gap-16">
+      <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 md:gap-16 items-center px-6">
         
         {/* TEXT */}
         <motion.div
@@ -28,16 +28,13 @@ export default function About() {
           whileInView={{ x: 0, opacity: 1 }}
           transition={{ duration: 0.6 }}
         >
-          <h2 className="mb-4 text-sm font-bold tracking-[0.24em] text-cyan-700">
+          <h2 className="text-5xl font-extrabold text-primary mb-6">
             ABOUT
           </h2>
 
-          <h3 className="text-3xl font-extrabold tracking-tight sm:text-4xl">
-            Luu Tan Loc
+          <h3 className="text-2xl font-bold mb-3">
+            Luu Tan Loc / ShikoFT /Habyss
           </h3>
-          <p className="mb-4 mt-2 text-base font-semibold text-slate-600">
-            /ShikoFT <span className="ml-2 text-cyan-700">/Habyss</span>
-          </p>
 
           <p className="text-gray-600 leading-relaxed mb-6">
             Video Creator / Motion Graphics Designer <br />
