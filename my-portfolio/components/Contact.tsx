@@ -2,13 +2,13 @@
 
 import { motion } from "framer-motion";
 import { useState } from "react";
+import { contactEmail } from "@/data/contact";
 
 export default function Contact() {
-  const email = "luutanloc39S@gmail.com";
   const [copied, setCopied] = useState(false);
 
   const handleCopy = async () => {
-    await navigator.clipboard.writeText(email);
+    await navigator.clipboard.writeText(contactEmail);
     setCopied(true);
 
     setTimeout(() => {

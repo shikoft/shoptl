@@ -328,6 +328,7 @@ export const projects: Project[] = [
   {
     title: "Sandrone đánh piano",
     slug: "sandrone-piano",
+    externalLink: "https://github.com/shikoft/sandrone-piano-backup",
     image: "/showcase/sandrone.webp",
     desc: "Piano performance and character animation in Blender.",
     overview: "A Genshin Impact fan animation built around a short piano performance, with attention to finger movement, timing, and warm room lighting.",
@@ -338,6 +339,7 @@ export const projects: Project[] = [
   {
     title: "Mộc Thư",
     slug: "moc-thu-library",
+    externalLink: "https://ktrinh2007.pythonanywhere.com/",
     image: "/showcase/moc-thu.webp",
     desc: "An online library project built with Django.",
     overview: "A library website for finding and reading books, with workflows for reader accounts and borrowing requests.",
@@ -348,6 +350,7 @@ export const projects: Project[] = [
   {
     title: "Cỏ & Khói",
     slug: "co-va-khoi",
+    externalLink: "https://co-va-khoi-demo.vercel.app/",
     image: "/showcase/co-va-khoi.webp",
     desc: "A coffee shop management project.",
     overview: "A student group project for a coffee shop, covering the ordering and reservation flows.",
