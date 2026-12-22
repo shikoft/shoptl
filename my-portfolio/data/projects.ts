@@ -339,7 +339,7 @@ export const projects: Project[] = [
   {
     title: "Mộc Thư",
     slug: "moc-thu-library",
-    externalLink: "https://ktrinh2007.pythonanywhere.com/",
+    externalLink: "https://moc-thu-nine.vercel.app/",
     image: "/showcase/moc-thu.webp",
     desc: "An online library project built with Django.",
     overview: "A library website for finding and reading books, with workflows for reader accounts and borrowing requests.",
